@@ -30,7 +30,7 @@ async def lifespan(app):
 
 app = FastAPI(title='Grand Mobile · Support Copilot', version='0.1.0', lifespan=lifespan,
               description='Локальный MVP. Черновики и статусы не отправляются в Grand Mobile.')
-app.add_middleware(TrustedHostMiddleware, allowed_hosts=['localhost', '127.0.0.1', '[::1]', 'testserver'])
+app.add_middleware(TrustedHostMiddleware, allowed_hosts=['localhost', '127.0.0.1', '[::1]', 'testserver', 'ali-nur.onrender.com'])
 
 
 @app.middleware('http')
